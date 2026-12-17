@@ -1085,9 +1085,9 @@ checksum = "5d15f86d12da44cd8d4ec3c73984537eb7f4cadcb9776a575a0a8a05ca11005c"
 
 [[package]]
 name = "math-core"
-version = "0.9.0"
+version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1fbcfafbb044793948a288d2b20bc1cb7d6f07ac0a33232165b2e2e742082127"
+checksum = "990d5368a52ee19be244e8ef6ed8aa1b79ce43da4c8434e295c4de5cb4635dfc"
 dependencies = [
  "hashbrown",
  "kstring",
@@ -1103,9 +1103,9 @@ dependencies = [
 
 [[package]]
 name = "math-core-renderer-internal"
-version = "0.9.0"
+version = "0.9.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "d2a232c604d4a08a856316ab2e608b884db7b141a36e60e1056911a48116f949"
+checksum = "3e0cad11ec5de29a2abbf1511a835d7183086e666b2a654b7f1154e4592c6fb5"
 dependencies = [
  "bitflags",
  "dtoa",
@@ -1116,7 +1116,6 @@ dependencies = [
  "serde",
  "stable-arena",
  "static_assertions",
- "strum",
  "strum_macros",
 ]
 
