@@ -10,7 +10,7 @@ publish = false
 crate-type = ["cdylib"]
 
 [dependencies]
-itertools = "0.15"
+itertools = "0.16"
 meread = { path = "../meread", default-features = false }
 nvim-oxi = {
   git = "https://github.com/noib3/nvim-oxi",
